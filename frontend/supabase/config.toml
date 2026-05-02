@@ -1,0 +1,10 @@
+project_id = "cjjldoixxgtbreffrvpz"
+
+[functions.predict-raga]
+verify_jwt = false
+
+[functions.get-prediction-history]
+verify_jwt = false
+
+[functions.detect-pitch]
+verify_jwt = false

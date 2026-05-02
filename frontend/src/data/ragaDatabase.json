@@ -1,0 +1,98 @@
+{
+  "Yaman": {
+    "aarohana": "S R2 G3 M2 P D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 P M2 G3 R2 S"
+  },
+  "Bhairav": {
+    "aarohana": "S r1 G3 M1 P d1 N3 Ṡ",
+    "avarohana": "Ṡ N3 d1 P M1 G3 r1 S"
+  },
+  "Bhimpalasi": {
+    "aarohana": "S g2 M1 P n2 Ṡ",
+    "avarohana": "Ṡ n2 D2 P M1 g2 R2 S"
+  },
+  "Darbari Kanada": {
+    "aarohana": "S R2 g2 M1 P d1 n2 Ṡ",
+    "avarohana": "Ṡ d1 n2 P M1 g2 R2 S"
+  },
+  "Malkauns": {
+    "aarohana": "S g2 M1 d1 n2 Ṡ",
+    "avarohana": "Ṡ n2 d1 M1 g2 S"
+  },
+  "Bhupali": {
+    "aarohana": "S R2 G3 P D2 Ṡ",
+    "avarohana": "Ṡ D2 P G3 R2 S"
+  },
+  "Durga": {
+    "aarohana": "S R2 M1 P D2 Ṡ",
+    "avarohana": "Ṡ D2 P M1 R2 S"
+  },
+  "Kafi": {
+    "aarohana": "S R2 g2 M1 P D2 n2 Ṡ",
+    "avarohana": "Ṡ n2 D2 P M1 g2 R2 S"
+  },
+  "Kalyani": {
+    "aarohana": "S R2 G3 M2 P D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 P M2 G3 R2 S"
+  },
+  "Shankarabharanam": {
+    "aarohana": "S R2 G3 M1 P D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 P M1 G3 R2 S"
+  },
+  "Todi": {
+    "aarohana": "S r1 g2 M2 P d1 N3 Ṡ",
+    "avarohana": "Ṡ N3 d1 P M2 g2 r1 S"
+  },
+  "Marwa": {
+    "aarohana": "S r1 G3 M2 D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 M2 G3 r1 S"
+  },
+  "Puriya": {
+    "aarohana": "S r1 G3 M2 D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 M2 G3 r1 S"
+  },
+  "Bihag": {
+    "aarohana": "S G3 M1 P N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 P M1 G3 R2 S"
+  },
+  "Bageshri": {
+    "aarohana": "S g2 M1 D2 n2 Ṡ",
+    "avarohana": "Ṡ n2 D2 M1 g2 R2 S"
+  },
+  "Des": {
+    "aarohana": "S R2 M1 P N3 Ṡ",
+    "avarohana": "Ṡ n2 D2 P M1 g2 R2 S"
+  },
+  "Kedar": {
+    "aarohana": "S M1 M2 P D2 N3 Ṡ",
+    "avarohana": "Ṡ N3 D2 P M1 R2 S"
+  },
+  "Jaunpuri": {
+    "aarohana": "S R2 g2 M1 P d1 N3 Ṡ",
+    "avarohana": "Ṡ N3 d1 P M1 g2 R2 S"
+  },
+  "Ahir Bhairav": {
+    "aarohana": "S r1 G3 M1 P D2 n2 Ṡ",
+    "avarohana": "Ṡ n2 D2 P M1 G3 r1 S"
+  },
+  "Hamsadhwani": {
+    "aarohana": "S R2 G3 P N3 Ṡ",
+    "avarohana": "Ṡ N3 P G3 R2 S"
+  },
+  "Charukesi": {
+    "aarohana": "S R2 G3 M1 P d1 n2 Ṡ",
+    "avarohana": "Ṡ n2 d1 P M1 G3 R2 S"
+  },
+  "Hindolam": {
+    "aarohana": "S g2 M1 d1 n2 Ṡ",
+    "avarohana": "Ṡ n2 d1 M1 g2 S"
+  },
+  "Mohanam": {
+    "aarohana": "S R2 G3 P D2 Ṡ",
+    "avarohana": "Ṡ D2 P G3 R2 S"
+  },
+  "Madhyamavati": {
+    "aarohana": "S R2 M1 P n2 Ṡ",
+    "avarohana": "Ṡ n2 P M1 R2 S"
+  }
+}

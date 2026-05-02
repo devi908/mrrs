@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 20 14% 4%;
+    --foreground: 36 33% 94%;
+
+    --card: 20 14% 8%;
+    --card-foreground: 36 33% 94%;
+
+    --popover: 20 14% 6%;
+    --popover-foreground: 36 33% 94%;
+
+    --primary: 32 95% 55%;
+    --primary-foreground: 20 14% 4%;
+
+    --secondary: 350 45% 35%;
+    --secondary-foreground: 36 33% 94%;
+
+    --muted: 20 14% 15%;
+    --muted-foreground: 36 20% 60%;
+
+    --accent: 45 80% 60%;
+    --accent-foreground: 20 14% 4%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 20 14% 18%;
+    --input: 20 14% 18%;
+    --ring: 32 95% 55%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(32 95% 55%), hsl(350 45% 35%));
+    --gradient-gold: linear-gradient(135deg, hsl(45 80% 60%), hsl(32 95% 55%));
+    --gradient-subtle: linear-gradient(180deg, hsl(20 14% 8%), hsl(20 14% 4%));
+    --gradient-radial: radial-gradient(ellipse at center, hsl(32 95% 55% / 0.1), transparent 70%);
+    
+    --shadow-glow: 0 0 60px hsl(32 95% 55% / 0.3);
+    --shadow-card: 0 10px 40px hsl(0 0% 0% / 0.4);
+    
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 20 14% 6%;
+    --sidebar-foreground: 36 33% 94%;
+    --sidebar-primary: 32 95% 55%;
+    --sidebar-primary-foreground: 20 14% 4%;
+    --sidebar-accent: 20 14% 12%;
+    --sidebar-accent-foreground: 36 33% 94%;
+    --sidebar-border: 20 14% 18%;
+    --sidebar-ring: 32 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-gold);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-radial {
+    background-image: var(--gradient-radial);
+  }
+
+  .glow-primary {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse-slow 4s ease-in-out infinite;
+  }
+
+  .animate-wave {
+    animation: wave 2s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.5); }
+}
